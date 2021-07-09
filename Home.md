@@ -1,4 +1,4 @@
-# 概述
+## 概述
 
 omega-miya 是基于 [Nonebot2](https://github.com/nonebot/nonebot2) 以及 [OneBot](https://github.com/howmanybots/onebot) 协议的 QQ 机器人
 
