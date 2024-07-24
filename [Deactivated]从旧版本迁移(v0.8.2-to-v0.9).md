@@ -55,7 +55,7 @@ nonebot2 从 a16 到 b1 有较大变化，本项目也借此机会进行了一�
 
 2. **完全删除**当前版本项目文件
 
-3. 参照[安装说明](https://github.com/Ailitonia/omega-miya/wiki/%E5%BC%80%E5%A7%8B%E5%89%8D%E7%9A%84%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)以及[配置说明](https://github.com/Ailitonia/omega-miya/wiki/%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)进行安装新版本: [v0.9](https://github.com/Ailitonia/omega-miya/releases/tag/0.9)，配置时可以参考之前的 `.env` `.env.prod` 文件对照修改
+3. 安装新版本: [v0.9](https://github.com/Ailitonia/omega-miya/releases/tag/0.9)，配置时可以参考之前的 `.env` `.env.prod` 文件对照修改
 
 4. 完成安装后先运行一次 bot，**确保运行正常且成功初始化了数据库表结构**
 
